@@ -22,7 +22,7 @@ I build web apps end to end, from the database to the deploy. Since 2022 I've sh
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Zakilhg/MyLearningPlat"><b>Learning Platform</b></a><br>
+      <b>Learning Platform</b> <sub>(private repo)</sub><br>
       <sub>Next.js · TypeScript · Supabase · Pyodide</sub><br><br>
       Course platform with in-browser Python assignments, auto-graded tests and AI tutor feedback. Row-level security, 63 tests, CI.
     </td>
