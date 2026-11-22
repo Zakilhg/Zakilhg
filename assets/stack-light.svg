@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-labelledby="title">
+<title id="title">Tech stack: Front end: TypeScript, JavaScript, React, Next.js, Tailwind CSS, HTML/CSS; Back end: PHP, Laravel, Node.js, Express, REST APIs; Data &amp; tools: PostgreSQL, Supabase, MySQL, MongoDB, Git, Vercel</title>
+<style>
+  .label { font: 600 15px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; fill: #63666e; text-transform: uppercase; letter-spacing: 1px; }
+  .chip { animation: in .45s cubic-bezier(.2,.7,.2,1) backwards; }
+  .chip rect { fill: #ffffff; stroke: #e2e2dc; stroke-width: 1.5; }
+  .chip text { font: 500 16px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; fill: #17181a; }
+  @keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .chip { animation: none; } }
+</style>
+<rect x="1" y="1" width="1198" height="218" rx="18" fill="#fafaf7" stroke="#e2e2dc" stroke-width="2"/>
+<text class="label" x="40" y="52">Front end</text>
+<g class="chip" style="animation-delay:0.00s"><rect x="210" y="28" width="128" height="36" rx="8"/><text x="274" y="51" text-anchor="middle" textLength="96" lengthAdjust="spacingAndGlyphs">TypeScript</text></g>
+<g class="chip" style="animation-delay:0.08s"><rect x="348" y="28" width="128" height="36" rx="8"/><text x="412" y="51" text-anchor="middle" textLength="96" lengthAdjust="spacingAndGlyphs">JavaScript</text></g>
+<g class="chip" style="animation-delay:0.16s"><rect x="486" y="28" width="80" height="36" rx="8"/><text x="526" y="51" text-anchor="middle" textLength="48" lengthAdjust="spacingAndGlyphs">React</text></g>
+<g class="chip" style="animation-delay:0.24s"><rect x="576" y="28" width="99" height="36" rx="8"/><text x="625.5" y="51" text-anchor="middle" textLength="67" lengthAdjust="spacingAndGlyphs">Next.js</text></g>
+<g class="chip" style="animation-delay:0.32s"><rect x="685" y="28" width="147" height="36" rx="8"/><text x="758.5" y="51" text-anchor="middle" textLength="115" lengthAdjust="spacingAndGlyphs">Tailwind CSS</text></g>
+<g class="chip" style="animation-delay:0.40s"><rect x="842" y="28" width="109" height="36" rx="8"/><text x="896.5" y="51" text-anchor="middle" textLength="77" lengthAdjust="spacingAndGlyphs">HTML/CSS</text></g>
+<text class="label" x="40" y="116">Back end</text>
+<g class="chip" style="animation-delay:0.48s"><rect x="210" y="92" width="61" height="36" rx="8"/><text x="240.5" y="115" text-anchor="middle" textLength="29" lengthAdjust="spacingAndGlyphs">PHP</text></g>
+<g class="chip" style="animation-delay:0.56s"><rect x="281" y="92" width="99" height="36" rx="8"/><text x="330.5" y="115" text-anchor="middle" textLength="67" lengthAdjust="spacingAndGlyphs">Laravel</text></g>
+<g class="chip" style="animation-delay:0.64s"><rect x="390" y="92" width="99" height="36" rx="8"/><text x="439.5" y="115" text-anchor="middle" textLength="67" lengthAdjust="spacingAndGlyphs">Node.js</text></g>
+<g class="chip" style="animation-delay:0.72s"><rect x="499" y="92" width="99" height="36" rx="8"/><text x="548.5" y="115" text-anchor="middle" textLength="67" lengthAdjust="spacingAndGlyphs">Express</text></g>
+<g class="chip" style="animation-delay:0.80s"><rect x="608" y="92" width="118" height="36" rx="8"/><text x="667" y="115" text-anchor="middle" textLength="86" lengthAdjust="spacingAndGlyphs">REST APIs</text></g>
+<text class="label" x="40" y="180">Data &amp; tools</text>
+<g class="chip" style="animation-delay:0.88s"><rect x="210" y="156" width="128" height="36" rx="8"/><text x="274" y="179" text-anchor="middle" textLength="96" lengthAdjust="spacingAndGlyphs">PostgreSQL</text></g>
+<g class="chip" style="animation-delay:0.96s"><rect x="348" y="156" width="109" height="36" rx="8"/><text x="402.5" y="179" text-anchor="middle" textLength="77" lengthAdjust="spacingAndGlyphs">Supabase</text></g>
+<g class="chip" style="animation-delay:1.04s"><rect x="467" y="156" width="80" height="36" rx="8"/><text x="507" y="179" text-anchor="middle" textLength="48" lengthAdjust="spacingAndGlyphs">MySQL</text></g>
+<g class="chip" style="animation-delay:1.12s"><rect x="557" y="156" width="99" height="36" rx="8"/><text x="606.5" y="179" text-anchor="middle" textLength="67" lengthAdjust="spacingAndGlyphs">MongoDB</text></g>
+<g class="chip" style="animation-delay:1.20s"><rect x="666" y="156" width="61" height="36" rx="8"/><text x="696.5" y="179" text-anchor="middle" textLength="29" lengthAdjust="spacingAndGlyphs">Git</text></g>
+<g class="chip" style="animation-delay:1.28s"><rect x="737" y="156" width="90" height="36" rx="8"/><text x="782" y="179" text-anchor="middle" textLength="58" lengthAdjust="spacingAndGlyphs">Vercel</text></g>
+</svg>

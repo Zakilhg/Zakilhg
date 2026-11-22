@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="title desc">
+<title id="title">Zakaria Lahgaz</title>
+<desc id="desc">full-stack developer · laravel · react · next.js. Washington, DC area  ·  Freelancing since 2022  ·  Intern, Jan 2027</desc>
+<style>
+  .name { font: 700 58px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #17181a; letter-spacing: -1px; animation: rise .7s cubic-bezier(.2,.7,.2,1) .15s backwards; }
+  .prompt { font: 500 26px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; fill: #63666e; animation: fade .3s ease .7s backwards; }
+  .typed { font: 500 26px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; fill: #047857; animation: type 2.16s steps(48) 0.9s backwards; }
+  .caret { fill: #047857; transform: translateX(749px); animation: move 2.16s steps(48) 0.9s backwards, blink 1.1s step-end 3.06s infinite; }
+  .meta { font: 400 20px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #4b4e55; animation: rise .6s ease 3.21s backwards; }
+  .zcaret { animation: blink 1.1s step-end infinite; }
+  .logo { animation: pop .6s cubic-bezier(.2,.7,.2,1) backwards; transform-origin: 152px 160px; }
+  .pill { animation: fade .5s ease 3.46s backwards; }
+  .pulse { transform-origin: 939px 58px; animation: pulse 2s ease-out 3.46s infinite; }
+  .pill-text { font: 500 15px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; fill: #047857; }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  @keyframes fade { from { opacity: 0; } }
+  @keyframes pop { from { opacity: 0; transform: scale(.92); } to { opacity: 1; transform: none; } }
+  @keyframes type { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+  @keyframes move { from { transform: translateX(0); } to { transform: translateX(749px); } }
+  @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+  @keyframes pulse { 0% { opacity: .55; transform: scale(1); } 80%, 100% { opacity: 0; transform: scale(2.6); } }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; }
+  }
+</style>
+<defs>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#e2e2dc"/></pattern>
+  <linearGradient id="fadeR" x1="0" x2="1"><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>
+  <mask id="dotMask"><rect width="1200" height="320" fill="url(#fadeR)"/></mask>
+  <clipPath id="card"><rect x="1" y="1" width="1198" height="318" rx="18"/></clipPath>
+</defs>
+<rect x="1" y="1" width="1198" height="318" rx="18" fill="#fafaf7" stroke="#e2e2dc" stroke-width="2"/>
+<g clip-path="url(#card)"><rect width="1200" height="320" fill="url(#dots)" mask="url(#dotMask)"/></g>
+
+<g class="logo">
+  <g transform="translate(72 80) scale(0.625)">
+    <path fill="#17181a" d="M39.25 28H216.75V68L96.75 188H156.75V228H39.25V188L159.25 68H39.25Z"/>
+    <path class="zcaret" fill="#047857" d="M176.75 128H216.75V228H176.75Z"/>
+  </g>
+</g>
+
+<text class="name" x="300" y="150">Zakaria Lahgaz</text>
+<text class="prompt" x="300" y="204">$</text>
+<text class="typed" x="330" y="204" textLength="749" lengthAdjust="spacingAndGlyphs">full-stack developer · laravel · react · next.js</text>
+<rect class="caret" x="333" y="182" width="13" height="28" rx="1.5"/>
+<text class="meta" x="300" y="252">Washington, DC area  ·  Freelancing since 2022  ·  Intern, Jan 2027</text>
+
+<g class="pill">
+  <rect x="917" y="40" width="243" height="36" rx="18" fill="#e3f3ea"/>
+  <circle class="pulse" cx="939" cy="58" r="5" fill="#047857"/>
+  <circle cx="939" cy="58" r="5" fill="#047857"/>
+  <text class="pill-text" x="955" y="63" textLength="189" lengthAdjust="spacingAndGlyphs">open to opportunities</text>
+</g>
+</svg>
