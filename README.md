@@ -57,7 +57,6 @@ I build web apps end to end, from the database to the deploy. Since 2022 I've sh
 ### Right now
 
 - 🛠️ Polishing my learning platform and writing case studies for [zaklab.dev](https://zaklab.dev)
-- 🎓 Year Up United, IT track (support, cloud, systems)
 - 🗣️ English · Arabic · French
 
 <br>
